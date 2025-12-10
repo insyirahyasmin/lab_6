@@ -11,7 +11,7 @@
     $matric = "AI230040";
     $course = "Bachelor of Computer Science (Software Engineering)";
     $year = "Year 3";
-    $address = "Kuala Terengganu, Kelantan";
+    $address = "Kuala Terengganu, Terengganu";
 ?>
 
 <h2>My Details</h2>
